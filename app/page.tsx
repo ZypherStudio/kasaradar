@@ -33,6 +33,7 @@ import { TelegramAdminModal } from "@/components/TelegramAdminModal";
 import { MediaKitModal } from "@/components/MediaKitModal";
 import { CustomVsPrebuiltModal } from "@/components/CustomVsPrebuiltModal";
 import { RigRaterModal } from "@/components/RigRaterModal";
+import { PcBuilderModal } from "@/components/PcBuilderModal";
 import { KnowledgeHubFaq } from "@/components/KnowledgeHubFaq";
 import { AdBanner } from "@/components/AdBanner";
 import { MobileBottomNav } from "@/components/MobileBottomNav";
@@ -85,6 +86,7 @@ export default function Home() {
   const [isMediaKitOpen, setIsMediaKitOpen] = useState<boolean>(false);
   const [isCustomVsPrebuiltOpen, setIsCustomVsPrebuiltOpen] = useState<boolean>(false);
   const [isRigRaterOpen, setIsRigRaterOpen] = useState<boolean>(false);
+  const [isPcBuilderOpen, setIsPcBuilderOpen] = useState<boolean>(false);
 
   const [emailModalData, setEmailModalData] = useState<{
     productName: string;
@@ -217,6 +219,10 @@ export default function Home() {
         setIsRigRaterOpen(false);
         return;
       }
+      if (isPcBuilderOpen) {
+        setIsPcBuilderOpen(false);
+        return;
+      }
       if (isAdInspectorOpen) {
         setIsAdInspectorOpen(false);
         return;
@@ -275,6 +281,7 @@ export default function Home() {
     isEmailModalOpen,
     isCustomVsPrebuiltOpen,
     isRigRaterOpen,
+    isPcBuilderOpen,
     activeTab
   ]);
 
@@ -389,6 +396,10 @@ export default function Home() {
           if (typeof window !== "undefined") window.history.pushState({ modal: "rig" }, "", "#sistem-puanla");
           setIsRigRaterOpen(true);
         }}
+        onOpenPcBuilder={() => {
+          if (typeof window !== "undefined") window.history.pushState({ modal: "builder" }, "", "#pc-kur");
+          setIsPcBuilderOpen(true);
+        }}
       />
 
       {/* Main Content Area */}
@@ -473,6 +484,10 @@ export default function Home() {
           onOpenRigRater={() => {
             if (typeof window !== "undefined") window.history.pushState({ modal: "rig" }, "", "#sistem-puanla");
             setIsRigRaterOpen(true);
+          }}
+          onOpenPcBuilder={() => {
+            if (typeof window !== "undefined") window.history.pushState({ modal: "builder" }, "", "#pc-kur");
+            setIsPcBuilderOpen(true);
           }}
         />
 
@@ -806,6 +821,14 @@ export default function Home() {
       <RigRaterModal
         isOpen={isRigRaterOpen}
         onClose={() => setIsRigRaterOpen(false)}
+        systems={PREBUILT_SYSTEMS}
+        onSelectSystemDetail={(s) => setSelectedDetailSystem(s)}
+      />
+
+      {/* KILLER FEATURE: Sıfırdan PC Toplama Aracı (PC Kur) */}
+      <PcBuilderModal
+        isOpen={isPcBuilderOpen}
+        onClose={() => setIsPcBuilderOpen(false)}
         systems={PREBUILT_SYSTEMS}
         onSelectSystemDetail={(s) => setSelectedDetailSystem(s)}
       />

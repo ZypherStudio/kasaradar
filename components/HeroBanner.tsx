@@ -21,6 +21,7 @@ interface HeroBannerProps {
   onOpenDdosShield?: () => void;
   onOpenCustomVsPrebuilt?: () => void;
   onOpenRigRater?: () => void;
+  onOpenPcBuilder?: () => void;
 }
 
 export const HeroBanner: React.FC<HeroBannerProps> = ({
@@ -40,7 +41,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
   onOpenUpgradeAdvisor,
   onOpenDdosShield,
   onOpenCustomVsPrebuilt,
-  onOpenRigRater
+  onOpenRigRater,
+  onOpenPcBuilder
 }) => {
   return (
     <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-neutral-900 via-neutral-900/60 to-neutral-950 border border-neutral-800 p-6 sm:p-10 mb-8 shadow-2xl">
@@ -134,6 +136,16 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
               >
                 <span>🏆 Sistemini Puanlat</span>
                 <span className="text-[10px] bg-amber-500/30 px-1.5 py-0.2 rounded font-black text-amber-200">Oyun Karnesi</span>
+              </button>
+            )}
+
+            {onOpenPcBuilder && (
+              <button
+                onClick={onOpenPcBuilder}
+                className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-emerald-500/20 to-cyan-500/20 hover:from-emerald-500/30 hover:to-cyan-500/30 text-emerald-300 border border-emerald-500/40 text-xs font-black flex items-center gap-1.5 transition-all cursor-pointer shadow-sm shadow-emerald-500/10 active:scale-95"
+              >
+                <span>🛠️ Sıfırdan PC Kur</span>
+                <span className="text-[10px] bg-emerald-500/30 px-1.5 py-0.2 rounded font-black text-emerald-200">Parça Topla</span>
               </button>
             )}
           </div>

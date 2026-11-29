@@ -21,7 +21,8 @@ import {
   Swords,
   Target,
   Crown,
-  Trophy
+  Trophy,
+  Wrench
 } from "lucide-react";
 import { UserAccount } from "./AuthModal";
 import { Logo } from "./Logo";
@@ -48,6 +49,7 @@ interface NavbarProps {
   onOpenPcRecommender?: () => void;
   onOpenMediaKit?: () => void;
   onOpenRigRater?: () => void;
+  onOpenPcBuilder?: () => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -69,7 +71,8 @@ export const Navbar: React.FC<NavbarProps> = ({
   onOpenCustomVsPrebuilt,
   onOpenPcRecommender,
   onOpenMediaKit,
-  onOpenRigRater
+  onOpenRigRater,
+  onOpenPcBuilder
 }) => {
   const [isToolsOpen, setIsToolsOpen] = useState<boolean>(false);
   const toolsRef = useRef<HTMLDivElement>(null);
@@ -240,10 +243,38 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <div className="absolute right-0 mt-2 w-72 rounded-2xl bg-neutral-900/95 backdrop-blur-2xl border border-neutral-700/80 p-2 shadow-2xl shadow-black/80 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
                   <div className="px-3 py-2 border-b border-neutral-800 text-[11px] font-bold text-neutral-400 uppercase tracking-wider flex items-center justify-between">
                     <span>Özel Araçlar</span>
-                    <span className="text-[10px] text-emerald-400 font-semibold lowercase">7 aktif araç</span>
+                    <span className="text-[10px] text-emerald-400 font-semibold lowercase">8 aktif araç</span>
                   </div>
 
                   <div className="p-1 space-y-1">
+                    {/* Sıfırdan PC Toplama Aracı (PC Kur) */}
+                    {onOpenPcBuilder && (
+                      <button
+                        onClick={() => {
+                          setIsToolsOpen(false);
+                          onOpenPcBuilder();
+                        }}
+                        className="w-full flex items-center justify-between p-2.5 rounded-xl hover:bg-neutral-800/80 text-left transition-all group cursor-pointer bg-emerald-500/10 hover:bg-emerald-500/15 border border-emerald-500/30"
+                      >
+                        <div className="flex items-center gap-2.5">
+                          <div className="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center border border-emerald-500/40 group-hover:bg-emerald-500/30 transition-colors">
+                            <Wrench className="w-4 h-4 text-emerald-400" />
+                          </div>
+                          <div>
+                            <div className="text-xs font-bold text-white group-hover:text-emerald-300 flex items-center gap-1.5">
+                              <span>Sıfırdan PC Kur</span>
+                              <span className="text-[10px] px-1.5 py-0.2 rounded bg-emerald-500/25 text-emerald-300 font-black">
+                                Toplama
+                              </span>
+                            </div>
+                            <div className="text-[11px] text-neutral-400 line-clamp-1">
+                              Uyumlu 7 parça seç &amp; hazır kasalarla kıyasla
+                            </div>
+                          </div>
+                        </div>
+                        <ChevronRight className="w-4 h-4 text-neutral-600 group-hover:text-neutral-300 group-hover:translate-x-0.5 transition-all" />
+                      </button>
+                    )}
                     {/* Sistemini Puanlat & GTA 6 Testi */}
                     {onOpenRigRater && (
                       <button
