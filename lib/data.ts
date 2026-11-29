@@ -1869,6 +1869,54 @@ export const PREBUILT_SYSTEMS: PrebuiltSystem[] = [
       { name: "Lian Li Lancool 216 + FSP 850W Gold", category: "Kasa", individualNewPrice: 7900, buyUrl: "https://www.gencergaming.com/hazir-sistemler", store: "Gençer Gaming" }
     ],
     recommendedMonitors: [MONITORS_DATABASE[3], MONITORS_DATABASE[7], MONITORS_DATABASE[11]]
+  },
+
+  // 27. YOUTUBE SHORTS (bench5x5) - 27.860 TL "ÖLÜ BÜTÇE" TOPLAMA SİSTEM
+  {
+    id: "bench5x5-27k-rx580-toplama",
+    title: "bench5x5 Ölü Bütçe Toplama (R5 5500 / RX 580 8GB)",
+    seller: "YouTube (bench5x5)",
+    sellerLogo: "🎬",
+    sellerColor: "#ef4444",
+    price: 27860,
+    installmentsText: "Parça parça sıfır toplama (7 Parça Özeti)",
+    cpuBrand: "AMD",
+    gpuBrand: "AMD",
+    listedDate: "Bugün 23:40 eklendi",
+    cpu: "AMD Ryzen 5 5500 Tray (4.2GHz 6C/12T)",
+    cpuTier: 55,
+    gpu: "Turbox Radeon RX 580 Antares Volga 8GB",
+    gpuTier: 33,
+    gpuVram: "8GB GDDR5",
+    ram: "16GB (2x8GB) Mushkin Redline DDR4 3600MHz",
+    ramType: "DDR4",
+    ramSizeGb: 16,
+    ssd: "512GB KIOXIA BG6 NVMe M.2",
+    ssdSizeGb: 512,
+    motherboard: "Gigabyte A520M K V2 DDR4",
+    psu: "PowerBoost M5001B Seaview 500W Dahili PSU",
+    caseModel: "PowerBoost M5001B Seaview Siyah Akvaryum",
+    cooling: "Thermalright Assassin X 90 SE ARGB TL-P9-S",
+    imageUrl: "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80",
+    directUrl: "https://www.youtube.com/shorts/RvQLl_gfy6g",
+    fpScore: 6.4,
+    individualZeroPrice: 27860,
+    individualSecondHandPrice: 13500,
+    badge: "Shorts Toplama",
+    highlight: "YouTube Shorts (@bench5x5) 27.860 TL'lik sıfır toplama rehberi. Aynı bütçedeki hazır RTX 4060 kasalarla kıyaslamak için birebir!",
+    targetResolution: "1080p Ultra",
+    warranty: "Parça Bazlı 2 Yıl Distribütör Garantili",
+    tdpWatts: 310,
+    partsBreakdown: [
+      { name: "Turbox Radeon RX 580 Antares Volga 8GB", category: "Ekran Kartı", individualNewPrice: 7799, buyUrl: "https://www.n11.com/arama?q=RX+580+8GB", store: "N11" },
+      { name: "AMD Ryzen 5 5500 Tray", category: "İşlemci", individualNewPrice: 4642, buyUrl: "https://www.amazon.com.tr/s?k=AMD+Ryzen+5+5500+Tray&tag=kasaradar-21", store: "Amazon TR" },
+      { name: "Gigabyte A520M K V2 DDR4", category: "Anakart", individualNewPrice: 2449, buyUrl: "https://www.amazon.com.tr/s?k=Gigabyte+A520M+K+V2&tag=kasaradar-21", store: "Amazon TR" },
+      { name: "Mushkin Redline 16GB (2x8GB) 3600MHz DDR4", category: "RAM", individualNewPrice: 4954, buyUrl: "https://www.n11.com/arama?q=Mushkin+Redline+16GB+DDR4", store: "N11" },
+      { name: "KIOXIA BG6 512GB KBG6AZNV512G NVMe", category: "SSD", individualNewPrice: 4599, buyUrl: "https://www.n11.com/arama?q=KIOXIA+BG6+512GB", store: "N11" },
+      { name: "Thermalright Assassin X 90 SE ARGB TL-P9-S", category: "Soğutucu", individualNewPrice: 999, buyUrl: "https://www.gaming.gen.tr/?s=Thermalright+Assassin+X+90+SE", store: "Gaming.Gen.TR" },
+      { name: "PowerBoost M5001B Seaview Siyah 500W", category: "Kasa", individualNewPrice: 2418, buyUrl: "https://www.akakce.com/arama/?q=PowerBoost+M5001B+Seaview+500W", store: "KraftOnline" }
+    ],
+    recommendedMonitors: [MONITORS_DATABASE[0], MONITORS_DATABASE[4]]
   }
 ];
 

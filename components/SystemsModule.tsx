@@ -110,11 +110,12 @@ export const SystemsModule: React.FC<SystemsModuleProps> = ({
       "Amazon TR",
       "Trendyol",
       "Mediamarkt",
-      "Teknosa"
+      "Teknosa",
+      "YouTube (bench5x5)"
     ],
     []
   );
-  const gpus = useMemo(() => ["all", "RTX 3050", "RTX 4060", "RTX 4060 Ti", "RTX 4070", "RTX 4070 SUPER", "RTX 4080 SUPER", "RX 7700 XT", "RX 7800 XT", "RX 6600"], []);
+  const gpus = useMemo(() => ["all", "RX 580", "RTX 3050", "RTX 4060", "RTX 4060 Ti", "RTX 4070", "RTX 4070 SUPER", "RTX 4080 SUPER", "RX 7700 XT", "RX 7800 XT", "RX 6600"], []);
 
   const filteredSystems = useMemo(() => {
     return systems
@@ -665,10 +666,16 @@ export const SystemsModule: React.FC<SystemsModuleProps> = ({
                     </div>
 
                     <div className="text-right">
-                      <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/30">
-                        <TrendingDown className="w-3 h-3" />
-                        {formatTL(savings)} Kâr
-                      </span>
+                      {savings > 0 ? (
+                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/30">
+                          <TrendingDown className="w-3 h-3" />
+                          {formatTL(savings)} Kâr
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-amber-300 bg-amber-500/10 px-2 py-0.5 rounded-full border border-amber-500/30">
+                          Parça Listesi
+                        </span>
+                      )}
                     </div>
                   </div>
 
