@@ -9,6 +9,10 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/telegram-broadcast", "/api/telegram-config"],
       },
       {
+        userAgent: ["Mediapartners-Google", "Google-Display-Ads-Bot"],
+        allow: ["/", "/ads.txt"],
+      },
+      {
         userAgent: [
           "GPTBot",
           "ChatGPT-User",

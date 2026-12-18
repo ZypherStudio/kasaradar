@@ -94,6 +94,14 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
     >
       <head>
+        {/* Google AdSense Ownership Verification & Auto Ads */}
+        <meta name="google-adsense-account" content="ca-pub-3063026586615663" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3063026586615663"
+          crossOrigin="anonymous"
+        />
+
         {/* Google tag (gtag.js) */}
         <script
           async

@@ -1,3 +1,4 @@
+google.com, pub-3063026586615663, DIRECT, f08c47fec0942fa0
 # KasaRadar ads.txt
 # Adsterra veya Google AdSense satırlarınızı buraya ekleyebilirsiniz.
 # Adsterra panelinizdeki "ads.txt" sekmesinden aldığınız kodu doğrudan bu dosyaya yapıştırabilirsiniz.
